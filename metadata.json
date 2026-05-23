@@ -1,0 +1,6 @@
+{
+  "name": "Home Budget Manager",
+  "description": "A simple and organized household budget and daily expense manager with offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
